@@ -16,7 +16,6 @@ response = requests.get(url, headers=headers, data=payload)
 
 # Prepare output path: same directory as this script
 output_path = Path(__file__).resolve().parent / "response.json"
-
 # Write the response to a JSON file
 try:
     # Try to parse JSON
